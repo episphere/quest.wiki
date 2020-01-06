@@ -1,3 +1,3 @@
 Welcome to the quest wiki!
-/n
+<br>
 [Documentation](https://github.com/episphere/quest/wiki/Documentation)
