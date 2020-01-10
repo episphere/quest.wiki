@@ -10,7 +10,7 @@ v0.1
 <br>a.	77 = Don’t Know
 <br>b.	88 = NA
 <br>c.	99 = Prefer not to answer
-       The length of these response codes is increased as needed to avoid confusion with codes for other
+<br>      The length of these response codes is increased as needed to avoid confusion with codes for other
 possible responses or the limits for integer responses. For example, if there are 10 other 
 response categories, 777 = Don’t know.  If age is requested as an integer and the maximum age
 allowed is 150, then 7777 = Don’t know. 
