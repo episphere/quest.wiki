@@ -46,6 +46,7 @@ Free text
 For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
 
 ## Example
+<pre>
 [NAME] What is your name?
 [FST_NAME] First name |__|
 [LST_NAME] Last name |__|
@@ -70,3 +71,4 @@ For all numeric and free text responses that are not part of a categorical respo
 Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
 NAME	FST_NAME	LST_NAME	AGE	OWNER	PETS	1	2	3	4	5	otherpets	BREED	WALK
 1	Sam	Smith	38	1	1	1	0	1	0	1	rabbits	lab	99
+<pre>
