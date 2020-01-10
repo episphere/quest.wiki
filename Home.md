@@ -9,6 +9,8 @@ var s = "JavaScript syntax highlighting";
 alert(s);
 ```
 
+Inline `code` has `back-ticks around` it.
+
 #### Default Settings
 1.	Categorical response options are numbered beginning at 0 unless otherwise specified.
 2.	The following response codes correspond with the following options:
