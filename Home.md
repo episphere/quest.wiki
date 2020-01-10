@@ -43,7 +43,7 @@ Piped response
 #### Numeric and free text responses:
 
 **Numeric**
-|__|__| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.  Repeat combination to indicate the number of digits required for response (e.g. |__|__| = Age with maximum of 99, Date of a month; |__|__|__|__| = year) 
+|\_\_|\_\_| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.  Repeat combination to indicate the number of digits required for response (e.g. |__|__| = Age with maximum of 99, Date of a month; |__|__|__|__| = year) 
 Free text
 |__| - Pipe, underscore, space, underscore, pipe, indicates a free text response that is limited to a single line.  Note, length of line is indeterminate unless otherwise specified.
 |___| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
