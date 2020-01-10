@@ -27,7 +27,6 @@ allowed is 150, then 7777 = Don’t know.
 #### Piped response
 {$QUESTION_NAME} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question in prentices (e.g. (A1)) into the text of the other question (e.g. A2) where the response should appear.
 
-
 #### Categorical responses
 
 **Select One**
