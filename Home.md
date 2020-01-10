@@ -30,6 +30,7 @@ Piped response
 
 
 Categorical responses
+
 Select One
 (#) - Prentices preceding response options indicate that only one option may be selected.  In the absence of information between the brackets, default numbering will be applied.
 Select Many
