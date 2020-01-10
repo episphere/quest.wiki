@@ -47,10 +47,10 @@ allowed is 150, then 7777 = Don’t know.
 ### Numeric and free text responses
 
 #### Numeric
-|\_| - Pipe, underscore, pipe, indicates a numeric response.  Repeat combination to indicate the number of digits required for response (e.g. |\_\_|\_\_| = Age with maximum of 99, Date of a month; |\_\_|\_\_|\_\_|\_\_| = year) 
+|\_| - Pipe, underscore, pipe, indicates a numeric response.  Repeat combination to indicate the number of digits required for response (e.g. |\_|\_| = Age with maximum of 99, Date of a month; |\_|\_|\_|\_| = year) 
 
 #### Free text
-|\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified.
+|\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
 |\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
 For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
 
@@ -61,7 +61,7 @@ For all numeric and free text responses that are not part of a categorical respo
 [LST_NAME] Last name |__|
 
 [AGE] ${FST_NAME}, how old are you?
-|__|__|
+|_|_|
 
 [OWNER] Do you own a pet?
 #YN
