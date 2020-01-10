@@ -40,7 +40,7 @@ allowed is 150, then 7777 = Don’t know.
 **Categorical Free text responses**
 [textbox: VARIABLE_NAME] – Added at the end of a response option will display a follow-up text box if that response option is selected (e.g. Other: Specify, None of these fully describe me: Please describe).  The text box will only be displayed to the participant if that response option is selected.  The variable name indicated will be the text response variable name in the output. Note, length of response is indeterminate unless otherwise specified.
 
-#### Numeric and free text responses:
+#### Numeric and free text responses
 
 **Numeric**
 |\_\_|\_\_| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.  Repeat combination to indicate the number of digits required for response (e.g. |\_\_|\_\_| = Age with maximum of 99, Date of a month; |\_\_|\_\_|\_\_|\_\_| = year) 
