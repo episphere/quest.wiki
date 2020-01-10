@@ -5,8 +5,7 @@ v0.1
 12-13-19
 
 ### Default Settings
-1.	Categorical response options are numbered beginning at 0 unless otherwise specified.
-2.	The following response codes correspond with the following options:
+1.	The following response codes correspond with the following options:
 <br>a.	77 = Don’t Know
 <br>b.	88 = NA
 <br>c.	99 = Prefer not to answer
@@ -17,25 +16,25 @@ allowed is 150, then 7777 = Don’t know.
 
 3.	#YN following a question indicates binary, 0 = No, 1 = Yes, response options.
 4.	#YNP following a question indicates 0 = No, 1 = Yes, 99 = Prefer not to answer, response options.
-5.	#Clear following a response indicates that if selected all other previously selected responses will be cleared.
+5.	[XX#CLEAR] preceding a response, where XX is a number code such as 99, indicates that if selected all other previously selected responses will be cleared.
 ### Syntax
 #### Text or question
-[TEXT] – Brackets enclosing all upper-case text indicates the beginning of a text section (e.g. background information, directions) or a question.  Numbers and underscores may be included, but there can be no spaces and the string must be started with a capitalized character (e.g. A1, BQBCK_AGE_V1R0, INTRO).  Text sections that are followed by response options will be read by the QUEST app as questions.  Text included in the brackets will be used as the name for that question should it be referred to in other questions (i.e. for applying skip logic or piping an answer given for one question into the text of another question) and for the variable name for that question in the output.
+[TEXT], [TEXT#] – Brackets enclosing all upper-case text indicates the beginning of a text section (e.g. background information, directions) or a question.  Numbers and underscores may be included, but there can be no spaces (e.g. A1, BQBCK_AGE_V1R0, INTRO).  Text sections that are followed by response options will be read by the QUEST app as questions.  Text included in the brackets will be used as the name for that question should it be referred to in other questions (i.e. for applying skip logic or piping an answer given for one question into the text of another question) and for the variable name for that question in the output. Text sections may contain spaces between paragraphs.  A new text section or question will not be created until indicated as described above.
 
 #### Skip logic
 -> TEXT – Skip logic is indicated with an arrow after the response variable to which the skip logic is applied.  The text following the arrow is the name of the question displayed if the indicated response variable is selected. 
 
 #### Piped response
-(QUESTION_NAME) – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question in prentices (e.g. (A1)) into the text of the other question (e.g. A2) where the response should appear.
+{$QUESTION_NAME} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question in prentices (e.g. (A1)) into the text of the other question (e.g. A2) where the response should appear.
 
 
 #### Categorical responses
 
 **Select One**
-(#) - Parenthesis preceding response options indicate that only one option may be selected.  In the absence of information between the brackets, default numbering will be applied.
+(#) - Parenthesis preceding response options indicate that only one option may be selected. This is also referred to as a radio button.  
 
 **Select Many**
-[#], [Text], [Text#] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  Numbers, text, and underscores may be used in between the brackets in any combination as long as it’s a single string.  Strings included between brackets will be used as the variable name for the output indicating selection of individual response options.  Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. In the absence of information between the brackets, default numbering will be applied.
+[#], [Text], [Text#] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  Numbers, text, and underscores may be used in between the brackets in any combination as long as it’s a single string.  Strings included between brackets will be used as the variable name for the output indicating selection of individual response options.  Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. This is also referred to as a check box.
 
 **Categorical Free text responses**
 [textbox: VARIABLE_NAME] – Added at the end of a response option will display a follow-up text box if that response option is selected (e.g. Other: Specify, None of these fully describe me: Please describe).  The text box will only be displayed to the participant if that response option is selected.  The variable name indicated will be the text response variable name in the output. Note, length of response is indeterminate unless otherwise specified.
