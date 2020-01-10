@@ -1,4 +1,4 @@
-Welcome to the quest wiki!
+### Welcome to the quest wiki!
 <br>
 QUEST – Questionnaire App – Documentation
 v0.1
@@ -19,7 +19,7 @@ allowed is 150, then 7777 = Don’t know.
 4.	#YNP following a question indicates 0 = No, 1 = Yes, 99 = Prefer not to answer, response options.
 5.	#Clear following a response indicates that if selected all other previously selected responses will be cleared.
 #### Syntax
-### Text or question
+##### Text or question
 [TEXT] – Brackets enclosing all upper-case text indicates the beginning of a text section (e.g. background information, directions) or a question.  Numbers and underscores may be included, but there can be no spaces and the string must be started with a capitalized character (e.g. A1, BQBCK_AGE_V1R0, INTRO).  Text sections that are followed by response options will be read by the QUEST app as questions.  Text included in the brackets will be used as the name for that question should it be referred to in other questions (i.e. for applying skip logic or piping an answer given for one question into the text of another question) and for the variable name for that question in the output.
 
 ### Skip logic
