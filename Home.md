@@ -4,7 +4,7 @@ QUEST – Questionnaire App – Documentation
 v0.1
 12-13-19
 
-Default Settings
+#### Default Settings
 1.	Categorical response options are numbered beginning at 0 unless otherwise specified.
 2.	The following response codes correspond with the following options:
 a.	77 = Don’t Know
