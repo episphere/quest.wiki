@@ -29,7 +29,7 @@ Piped response
 (QUESTION_NAME) – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question in prentices (e.g. (A1)) into the text of the other question (e.g. A2) where the response should appear.
 
 
-Categorical responses
+#### Categorical responses
 
 Select One
 (#) - Prentices preceding response options indicate that only one option may be selected.  In the absence of information between the brackets, default numbering will be applied.
