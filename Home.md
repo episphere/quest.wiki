@@ -7,9 +7,9 @@ v0.1
 #### Default Settings
 1.	Categorical response options are numbered beginning at 0 unless otherwise specified.
 2.	The following response codes correspond with the following options:
-a.	77 = Don’t Know
-b.	88 = NA
-c.	99 = Prefer not to answer
+<br>a.	77 = Don’t Know
+<br>b.	88 = NA
+<br>c.	99 = Prefer not to answer
        The length of these response codes is increased as needed to avoid confusion with codes for other
 possible responses or the limits for integer responses. For example, if there are 10 other 
 response categories, 777 = Don’t know.  If age is requested as an integer and the maximum age
