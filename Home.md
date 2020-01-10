@@ -37,12 +37,12 @@ Piped response
 **Select Many**
 [#], [Text], [Text#] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  Numbers, text, and underscores may be used in between the brackets in any combination as long as it’s a single string.  Strings included between brackets will be used as the variable name for the output indicating selection of individual response options.  Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. In the absence of information between the brackets, default numbering will be applied.
 
-** Categorical Free text responses**
+**Categorical Free text responses**
 [textbox: VARIABLE_NAME] – Added at the end of a response option will display a follow-up text box if that response option is selected (e.g. Other: Specify, None of these fully describe me: Please describe).  The text box will only be displayed to the participant if that response option is selected.  The variable name indicated will be the text response variable name in the output. Note, length of response is indeterminate unless otherwise specified.
 
 #### Numeric and free text responses:
 
-Numeric
+**Numeric**
 |__|__| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.  Repeat combination to indicate the number of digits required for response (e.g. |__|__| = Age with maximum of 99, Date of a month; |__|__|__|__| = year) 
 Free text
 |__| - Pipe, underscore, space, underscore, pipe, indicates a free text response that is limited to a single line.  Note, length of line is indeterminate unless otherwise specified.
