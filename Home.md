@@ -31,9 +31,10 @@ allowed is 150, then 7777 = Don’t know.
 #### Categorical responses
 
 **Select One**
+<br>
 (#) - Parenthesis preceding response options indicate that only one option may be selected. This is also referred to as a radio button.  
 
-**Select Many**
+**Select Many** <br>
 [#], [Text], [Text#] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  Numbers, text, and underscores may be used in between the brackets in any combination as long as it’s a single string.  Strings included between brackets will be used as the variable name for the output indicating selection of individual response options.  Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. This is also referred to as a check box.
 
 **Categorical Free text responses**
