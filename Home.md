@@ -61,7 +61,7 @@ For all numeric and free text responses that are not part of a categorical respo
 [LST_NAME] Last name |__|
 
 [AGE] ${FST_NAME}, how old are you?
-|_|_|
+|_|
 
 [OWNER] Do you own a pet?
 #YN
@@ -77,10 +77,10 @@ For all numeric and free text responses that are not part of a categorical respo
 |__|
 
 [WALK] How many times per day should a dog be walked?
-() Once per day
-() Two times per day
-() Three or more times per day
-() Prefer not to answer
+(1) Once per day
+(2) Two times per day
+(3) Three or more times per day
+(4) Prefer not to answer
 
 Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
 
