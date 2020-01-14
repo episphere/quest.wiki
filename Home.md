@@ -85,7 +85,7 @@ For all numeric and free text responses that are not part of a categorical respo
 
 
 | NAME          |   FST_NAME    |LST_NAME| AGE  |
-| :------------- |:-------------:| :-----:|:----:|
+| :-----------: |:-------------:| :-----:|:----:|
 | Sam Smith     |       Sam     | Smith  | 38
 
 
