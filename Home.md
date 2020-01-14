@@ -83,9 +83,8 @@ For all numeric and free text responses that are not part of a categorical respo
 (4) Prefer not to answer
 </pre>
 
-Colons can be used to align columns.
 
-| NAME          |   FST_NAME    |LST_NAME| AGE |
+| NAME          |   FST_NAME    |LST_NAME| AGE  |
 | ------------- |:-------------:| :-----:|:----:|
 | Sam           |       Sam     | Smith  | 38
 
