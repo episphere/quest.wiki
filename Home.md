@@ -82,6 +82,15 @@ For all numeric and free text responses that are not part of a categorical respo
 (3) Three or more times per day
 (4) Prefer not to answer
 </pre>
+
+Colons can be used to align columns.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
 
 NAME	FST_NAME	LST_NAME	AGE	OWNER	PETS	1	2	3	4	5	otherpets	BREED	WALK
