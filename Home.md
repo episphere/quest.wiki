@@ -86,7 +86,7 @@ For all numeric and free text responses that are not part of a categorical respo
 Colons can be used to align columns.
 
 | NAME          |   FST_NAME    |LST_NAME| AGE |
-| ------------- |:-------------:| -----: |----:|
+| ------------- |:-------------:| :-----:|:----:|
 | Sam           |       Sam     | Smith  | 38
 
 
