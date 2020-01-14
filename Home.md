@@ -83,13 +83,10 @@ For all numeric and free text responses that are not part of a categorical respo
 (4) Prefer not to answer
 </pre>
 
+Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
 
 | NAME          |   FST_NAME    |LST_NAME| AGE  | OWNER | PETS | 1  |  2 | 3 | 4  | 5  | OtherPets | BREED|WALK|
 | :-----------: |:-------------:| :-----:|:----:|:-----:|:----:|:--:|:--:|:-:|:--:|:--:|:---------:|:----:|:--:|
 | Sam Smith     |       Sam     | Smith  | 38   |   1   |  1   |  1 | 0  | 1 | 0  | 1  | rabbits   | lab  | 99 |
 
 
-Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
-
-NAME	FST_NAME	LST_NAME	AGE	OWNER	PETS	1	2	3	4	5	otherpets	BREED	WALK
-1	Sam	Smith	38	1	1	1	0	1	0	1	rabbits	lab	99
