@@ -86,7 +86,7 @@ For all numeric and free text responses that are not part of a categorical respo
 
 | NAME          |   FST_NAME    |LST_NAME| AGE  |
 | ------------- |:-------------:| :-----:|:----:|
-| Sam           |       Sam     | Smith  | 38
+|               |       Sam     | Smith  | 38
 
 
 Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
