@@ -31,7 +31,10 @@ allowed is 150, then 7777 = Don’t know.
 -> TEXT – Skip logic is indicated with an arrow after the response variable to which the skip logic is applied.  The text following the arrow is the name of the question displayed if the indicated response variable is selected. 
 
 ### Piped response
-{$QUESTION_NAME} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question in prentices (e.g. (A1)) into the text of the other question (e.g. A2) where the response should appear.
+{$QUESTION_NAME} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question, preceded by a $, in curly brackets (e.g. {$A1}) into the text of the other question where the response should appear.
+
+### Informational Pop-up
+{Button_Name}[Explanatory text] - To insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in curly brackets followed by the text to be included in the pop-up in brackets.   
 
 ### Categorical responses
 
@@ -60,7 +63,7 @@ For all numeric and free text responses that are not part of a categorical respo
 [FST_NAME] First name |__|
 [LST_NAME] Last name |__|
 
-[AGE] ${FST_NAME}, how old are you?
+[AGE] {$FST_NAME}, how old are you?
 |_|
 
 [OWNER] Do you own a pet?
@@ -80,13 +83,13 @@ For all numeric and free text responses that are not part of a categorical respo
 (1) Once per day
 (2) Two times per day
 (3) Three or more times per day
-(4) Prefer not to answer
+(99) Prefer not to answer
 </pre>
 
 Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
 
 | NAME          |   FST_NAME    |LST_NAME| AGE  | OWNER | PETS | 1  |  2 | 3 | 4  | 5  | OtherPets | BREED|WALK|
 | :-----------: |:-------------:| :-----:|:----:|:-----:|:----:|:--:|:--:|:-:|:--:|:--:|:---------:|:----:|:--:|
-| Sam Smith     |       Sam     | Smith  | 38   |   1   |  1   |  1 | 0  | 1 | 0  | 1  | rabbits   | lab  | 99 |
+| 1     |       Sam     | Smith  | 38   |   1   |  1   |  1 | 0  | 1 | 0  | 1  | rabbits   | lab  | 99 |
 
 
