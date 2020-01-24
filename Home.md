@@ -52,6 +52,15 @@ allowed is 150, then 7777 = Don’t know.
 #### Numeric
 |\_| - Pipe, underscore, pipe, indicates a numeric response.  |x,y| indicates a numeric response with a specific range (e.g. |40, 70| = a range of 40-70). 
 
+#### Date
+\_\_|\_\_|\_\_ - two underscores, pipe, two underscores, pipe, two underscores pipe, denotes date entry.  The default is for a 4 digit year. 
+
+#### Social Security Number
+|###-##-####| - denotes social security number entry.  Output is saved as 9 digits, dashes not included.
+
+#### Phone Number
+(###)###-#### - denotes phone number entry.
+
 #### Free text
 |\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
 |\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
