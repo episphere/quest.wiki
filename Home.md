@@ -53,7 +53,7 @@ allowed is 150, then 7777 = Don’t know.
 |\_| - Pipe, underscore, pipe, indicates a numeric response.  |x,y| indicates a numeric response with a specific range (e.g. |40, 70| = a range of 40-70). 
 
 #### Date
-__\/__\/__ - two underscores, slash, two underscores, slash, two underscores pipe, denotes date entry.  The default is for a 4 digit year. 
+\_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores pipe, denotes date entry.  The default is for a 4 digit year. 
 
 #### Social Security Number
 |###-##-####| - denotes social security number entry.  Output is saved as 9 digits, dashes not included.
