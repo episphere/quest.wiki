@@ -56,15 +56,18 @@ allowed is 150, then 7777 = Don’t know.
 \_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year. 
 
 #### Social Security Number
-|###-##-####| - denotes social security number entry.  Output is saved as 9 digits, dashes not included.
+|###-##-####| - denotes social security number entry.  Format will accept both ###-##-#### and ######### inputs. Output is saved as 9 digits, dashes not included.
 
 #### Phone Number
-(###)###-#### - denotes phone number entry.
+(###)-###-#### - denotes phone number entry. Format will accept both (###)###-#### and ###-###-#### inputs.
 
 #### Free text
 |\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
 |\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
 For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
+
+#### Email address
+|@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format.
 
 ## Example
 <pre>
