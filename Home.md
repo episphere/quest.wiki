@@ -118,8 +118,8 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 <pre>
 [NUMKIDS] Number of Children |__|__|numchildren|
 
-<loop max=20>
+&lt;loop max=20&gt;
 [KIDNAME,displayif=greaterThanOrEqual(numchildren,#loop)] What is child # #loop's name? |__|kidsname|
 [KIDAGE,displayif=greaterThanOrEqual(numchildren,#loop)]  What is child # #loop's age? |__|__|kidsage|
-</loop>
+&lt;/loop&gt;
 </pre>
