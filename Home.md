@@ -50,7 +50,7 @@ allowed is 150, then 7777 = Don’t know.
 ### Numeric and free text responses
 
 #### Numeric
-|\_| - Pipe, underscore, pipe, indicates a numeric response.  |x,y| indicates a numeric response with a specific range (e.g. |40, 70| = a range of 40-70). 
+|\_\_|\_\_| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.   
 
 #### Date
 \_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year. 
@@ -68,6 +68,14 @@ For all numeric and free text responses that are not part of a categorical respo
 
 #### Email address
 |@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format.
+
+### Looping
+<loop max = num>
+[QID, displayif=function(responseId,#loop)] 
+ ...
+</loop>
+where function = {greaterThan, greaterThanOrEqual, lessThan, lessThanOrEqual, equals}
+
 
 ## Example
 <pre>
@@ -98,10 +106,20 @@ For all numeric and free text responses that are not part of a categorical respo
 (99) Prefer not to answer
 </pre>
 
+
 Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other, whose favorite breed of dog is a lab, and would prefer not to answer how many times per day a dog should be walked.
 
 | NAME          |   FST_NAME    |LST_NAME| AGE  | OWNER | PETS | 1  |  2 | 3 | 4  | 5  | OtherPets | BREED|WALK|
 | :-----------: |:-------------:| :-----:|:----:|:-----:|:----:|:--:|:--:|:-:|:--:|:--:|:---------:|:----:|:--:|
 | 1     |       Sam     | Smith  | 38   |   1   |  1   |  1 | 0  | 1 | 0  | 1  | rabbits   | lab  | 99 |
 
+## Looping Example 
 
+<pre>
+[NUMKIDS] Number of Children |__|__|numchildren|
+
+<loop max=20>
+[KIDNAME,displayif=greaterThanOrEqual(numchildren,#loop)] What is child # #loop's name? |__|kidsname|
+[KIDAGE,displayif=greaterThanOrEqual(numchildren,#loop)]  What is child # #loop's age? |__|__|kidsage|
+</loop>
+</pre>
