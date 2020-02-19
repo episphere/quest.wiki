@@ -70,7 +70,7 @@ For all numeric and free text responses that are not part of a categorical respo
 |@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format.
 
 ### Looping [advanced]
-The questionnaire doesn't actually loop, but rather unrolls the loop.  The &lt;loop&gt; tag writes out the questions within the tag "max" times.  The question Id are changed from QID to QID_#.  A variable #loop, the loop index, is defined starting with the value of 1 for the first iteration of the loop. The displayif tag must be used in all question with the loop to prevent questions from being displayed when the loop is complete.  Typically, a question before the loop will provide the number of iterations.
+The questionnaire doesn't actually loop, but rather unrolls the loop.  The &lt;loop&gt; tag writes out the questions within the tag "max" times.  The question Id are changed from QID to QID_#.  A variable #loop, the loop index, is defined starting with the value of 1 for the first iteration of the loop. The displayif tag must be used in all questions within the loop to prevent questions from being displayed after the loop is completed.  Typically, a question before the loop will provide the number of iterations.
 
 
 <pre>
@@ -78,7 +78,7 @@ The questionnaire doesn't actually loop, but rather unrolls the loop.  The &lt;l
 [QID, displayif=function(responseId,#loop)] 
  ...
 &lt;/loop&gt;
-<pre>
+</pre>
 where function = {greaterThan, greaterThanOrEqual, lessThan, lessThanOrEqual, equals}
 
 
