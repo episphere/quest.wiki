@@ -16,7 +16,7 @@ allowed is 150, then 7777 = Don’t know.
 
 3.	#YN following a question indicates binary, 0 = No, 1 = Yes, response options.
 4.	#YNP following a question indicates 0 = No, 1 = Yes, 99 = Prefer not to answer, response options.
-5.	[XX#CLEAR] preceding a response, where XX is a number code such as 99, indicates that if selected all other previously selected responses will be cleared.
+5.	(99) or [99] preceding a response, indicates that if selected all other previously selected responses will be cleared.
 ## Syntax
 ### Text or question
 [TEXT], [TEXT#] – Brackets enclosing all upper-case text indicates the beginning of a text section (e.g. background information, directions) or a question.  Numbers and underscores may be included, but there can be no spaces (e.g. A1, BQBCK_AGE_V1R0, INTRO).  Text sections that are followed by response options will be read by the QUEST app as questions.  Text included in the brackets will be used as the name for that question should it be referred to in other questions (i.e. for applying skip logic or piping an answer given for one question into the text of another question) and for the variable name for that question in the output. Text sections may contain spaces between paragraphs.  A new text section or question will not be created until indicated as described above.
@@ -89,7 +89,7 @@ where function = {greaterThan, greaterThanOrEqual, lessThan, lessThanOrEqual, eq
 [LST_NAME] Last name |__|
 
 [AGE] {$FST_NAME}, how old are you?
-|_|
+|__|__|
 
 [OWNER] Do you own a pet?
 #YN
@@ -99,7 +99,7 @@ where function = {greaterThan, greaterThanOrEqual, lessThan, lessThanOrEqual, eq
 [2] Cats
 [3] Fish
 [4] Birds
-[5] Other: Specify [textbox:otherpets]
+[5] Other: Specify [text box:otherpets]
 
 [BREED] List your favorite breed of dog
 |__|
