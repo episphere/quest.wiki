@@ -98,3 +98,35 @@ Sometimes the you may have a multiple choice question where the user can choose 
 (0) no
 ```
 Now, when the user chooses "wrote" and "played a game" for [Q1], the queue is filled with [Q1A],[Q1C], and [Q2]. The order is [Q1] -> [Q1A] -> [Q1C] -> [Q2].  This does continue to become more complicated for cases where you have multiple follow up questions.  In this case, your question MUST contain skip logic to continue, as an example:
+
+```
+[Q1] Select from the following list any activity you performed at work yesterday
+[1] wrote -> Q1A
+[2] read -> Q1B
+[3] played a game (including sports) -> Q1C
+[4] went to a meeting -> Q1D
+< -> Q2>
+
+[Q1A] How many pages did you write? |__|__|
+< -> Q1E >
+
+[Q1E] What writing utensils did you use
+[0] pencil
+[1] pen
+[2] typewriter (whatever that is)
+[3] computer
+
+[Q1B] How many pages did you read? |__|__| 
+
+[Q1C] What game did you play |__|
+
+[Q1D] How did that work our for you? |__|
+
+[Q2] Do you have any children
+(1) yes
+(0) no
+```
+
+This more complicated case is easily viewed as a tree.  Starting with [Q1] as the parent node, all the selected responses are add as children to [Q1].  The < -> > (always add) element adds a child to parent node as well.  In this case, a no response (#NR) is not needed because it is handled by the always add element.  The tree for the case when "wrote" and "played can be viewed as
+
+![](https://github.com/episphere/docs/blob/master/QuestScreenshots/tree.svg)
