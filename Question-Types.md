@@ -4,10 +4,11 @@ The quest tool allows the questionnaire provider to ask fairly complicated quest
 
 The simplest question type asks the participant for some information.  The questionnaire provider does not give additional logic on the flow of the questions.
 
-
-    [Q1] How old are you? |__|__|
-
-    [Q2] Which pets do you have?
+| markdown | view |
+| --- | --- |
+|    [Q1] How old are you? |__|__| |  |
+|                                  |  |
+|   [Q2] Which pets do you have?   |  |
     [1] cats
     [2] dogs
     [3] fish
