@@ -74,8 +74,8 @@ you would notice what appears to be strange results.  Let's say you choose "wrot
 (1) yes
 (0) no
 ```
-# Multiple choice skipping
-Sometimes the you may have a multiple choice question where the user can choose multiple options, and each response has a set of follow-up questions.  If you tried you question like this,
+
+In order to handle this case appropriately, you need to use the _always add_ element < -> QID >, which always adds the question with id QID to the queue as in this example:
 
 ```
 [Q1] Select from the following list any activity you performed at work yesterday
@@ -129,4 +129,19 @@ Now, when the user chooses "wrote" and "played a game" for [Q1], the queue is fi
 
 This more complicated case is easily viewed as a tree.  Starting with [Q1] as the parent node, all the selected responses are add as children to [Q1].  The < -> > (always add) element adds a child to parent node as well.  In this case, a no response (#NR) is not needed because it is handled by the always add element.  The tree for the case when "wrote" and "played can be viewed as
 
-![](https://github.com/episphere/docs/blob/master/QuestScreenshots/tree.svg)
+![](https://github.com/episphere/docs/blob/master/QuestScreenshots/tree2.svg)
+
+The quest app models a questionnaire as a tree.  When the skip logic doesn't specify the next question, the default is to go to the following question in the markdown.  Whereas you can _always_ specify the skip logic, only using skip logic when necessary is probably best practice.
+
+# show question if...
+Another way to "skip" a question is using the displayif argument.  This allows up to skip questions based on the value of previous response.  Consider a long questionnaire a question near the end depends on a question at the beginning.  Our arrow based skip logic fails. We chose to use a displayif to handle this case. As in this example.
+
+```
+[Q1] how many dogs do you own? |__|__| 
+
+[Q2, displayif="greaterThanOrEqual(Q1,3)"] Why do you have so many dogs 
+|__| 
+
+[Q3] What is your name |__| 
+```
+In this example, if the user entered 3 or greater for question [Q1], question [Q2] would be skipped.
