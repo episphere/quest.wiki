@@ -145,3 +145,15 @@ Another way to "skip" a question is using the displayif argument.  This allows u
 [Q3] What is your name |__| 
 ```
 In this example, if the user entered 3 or greater for question [Q1], question [Q2] would be skipped.
+
+### Known Functions
+This displayif has many known functions. They include:
+* and
+* or
+* equals
+* lessThan
+* lessThanOrEqual
+* greaterThan
+* greaterThanOrEqual
+* difference
+* percentDif
