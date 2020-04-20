@@ -54,7 +54,10 @@ allowed is 150, then 7777 = Don’t know.
 <br>
 |\_\_|\_\_|VariableName| - Allows for a variable name to be entered. Variable name has to be in all capital letters.
 <br>
-|\_\_|\_\_|min,max| - Allows for a minimum and maximum number range for the number input. Example: |\_\_|\_\_|0,100|
+|\_\_|\_\_|min,max| - Allows for a minimum and maximum number range for the number input. 
+Example: |\_\_|\_\_|0,100|
+<br>
+The min or max can take a previous Variable Name from a previous number input.
 <br>
 Combined, every thing should look like |\_\_|\_\_|AGE|0,100|
 
