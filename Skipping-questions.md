@@ -156,4 +156,4 @@ This displayif has many known functions. They include:
 * greaterThan
 * greaterThanOrEqual
 * difference
-* percentDif
+* percentDiff
