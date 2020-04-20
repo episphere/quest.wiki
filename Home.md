@@ -51,7 +51,9 @@ allowed is 150, then 7777 = Don’t know.
 
 #### Numeric
 |\_\_|\_\_| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.
+<br>
 |\_\_|\_\_|variableName| allows for a variable name to be entered. 
+<br>
 |\_\_|\_\_|min,max| allows for a minimum and maximum range for the number input.
 
 #### Date
