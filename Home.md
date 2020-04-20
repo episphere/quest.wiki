@@ -59,7 +59,7 @@ Example: |\_\_|\_\_|0,100|
 <br>
 The min or max can take a previous Variable Name from a previous number input. Example: |\_\_|\_\_|AGE,100| or |\_\_|\_\_|0,AGE|
 <br>
-Combined, every thing should look like |\_\_|\_\_|AGE|0,100|
+Combined, every thing should look like |\_\_|\_\_|COUNT|0,100|
 
 #### Date
 \_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year. 
