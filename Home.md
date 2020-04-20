@@ -57,7 +57,7 @@ allowed is 150, then 7777 = Don’t know.
 |\_\_|\_\_|min,max| - Allows for a minimum and maximum number range for the number input. 
 Example: |\_\_|\_\_|0,100|
 <br>
-The min or max can take a previous Variable Name from a previous number input.
+The min or max can take a previous Variable Name from a previous number input. Example: |\_\_|\_\_|AGE,100| or |\_\_|\_\_|0,AGE|
 <br>
 Combined, every thing should look like |\_\_|\_\_|AGE|0,100|
 
