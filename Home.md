@@ -52,9 +52,9 @@ allowed is 150, then 7777 = Don’t know.
 #### Numeric
 |\_\_|\_\_| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.
 <br>
-|\_\_|\_\_|variableName| allows for a variable name to be entered. 
+|\_\_|\_\_|variableName| - Allows for a variable name to be entered. 
 <br>
-|\_\_|\_\_|min,max| allows for a minimum and maximum range for the number input.
+|\_\_|\_\_|min,max| - Allows for a minimum and maximum range for the number input.
 
 #### Date
 \_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year. 
