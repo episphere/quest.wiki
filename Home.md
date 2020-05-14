@@ -34,7 +34,10 @@ allowed is 150, then 7777 = Don’t know.
 {$QUESTION_NAME} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the name of the first question, preceded by a $, in curly brackets (e.g. {$A1}) into the text of the other question where the response should appear.
 
 ### Informational Pop-up
-{Button_Name}[Explanatory text] - To insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in curly brackets followed by the text to be included in the pop-up in brackets.   
+|popup|buttonText|title|popupText| - To insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in buttonText followed by an optional title for the pop-up and the text to be included in the pop-up in brackets.
+
+Example:   
+|popup|Example|Title|Here is the pop-up text|
 
 ### Categorical responses
 
