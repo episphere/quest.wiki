@@ -1,8 +1,8 @@
 ## Welcome to the quest wiki!
 <br>
 QUEST – Questionnaire App – Documentation
-v0.1
-12-13-19
+v0.2
+5-15-20
 
 ## Default Settings
 1.	The following response codes correspond with the following options:
