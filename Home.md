@@ -56,17 +56,21 @@ Example:
 #### Numeric
 |\_\_|\_\_| - Pipe, underscore, underscore, pipe, underscore, underscore, pipe indicates a numeric response.
 <br>
-|\_\_|\_\_|VARIABLENAME| - Allows for a variable name to be entered. Variable name has to be in all capital letters.
+|\_\_|\_\_|id=VARIABLENAME| - Allows for a variable name to be entered. Variable name has to be in all capital letters.
 <br>
-|\_\_|\_\_|min,max| - Allows for a minimum and maximum number range for the number input. 
-Example: |\_\_|\_\_|0,100|
+|\_\_|\_\_|min=# max=#| - Allows for a minimum and maximum number range for the number input. 
+Example: |\_\_|\_\_|min=0 max=100|
 <br>
-The min or max can take a previous Variable Name from a previous number input. Example: |\_\_|\_\_|AGE,100| or |\_\_|\_\_|0,AGE|
+The min or max can take a previous Variable Name from a previous number input. Example: |\_\_|\_\_|min=AGE max=100| or |\_\_|\_\_|min=0 max=AGE|
 <br>
-Combined, every thing should look like |\_\_|\_\_|VARNAME|0,100|
+Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 
 #### Date
-\_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year. 
+\_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year.
+
+### Time
+|time| - pipe, the word "time", and pipe should create an input type of time.
+it takes an optional id (e.g. |time|id=TIME1|) 
 
 #### Social Security Number
 |###-##-####| - denotes social security number entry.  Format will accept both ###-##-#### and ######### inputs. Output is saved as 9 digits, dashes not included.
