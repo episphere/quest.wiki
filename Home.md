@@ -68,7 +68,7 @@ Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 #### Date
 |date| - pipe, date, pipe, denotes date entry. It takes an optional id (e.g. |date|id=DATE1|) 
 
-### Time
+#### Time
 |time| - pipe, the word "time", and pipe should create an input type of time. It takes an optional id (e.g. |time|id=TIME1|) 
 
 #### Social Security Number
@@ -88,7 +88,7 @@ For all numeric and free text responses that are not part of a categorical respo
 #### Email address
 |@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format. It takes an optional id (e.g. |email|id=EMAIL1|) 
 
-### Images
+#### Images
 |image|URL|height,width| - Pipe, image, pipe, the image URL (without https:// attached), and as an optional input of the height of the image and the width of the image and concluding with another pipe.
 
 ### Looping [advanced]
