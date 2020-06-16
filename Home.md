@@ -65,6 +65,11 @@ The min or max can take a previous Variable Name from a previous number input. E
 <br>
 Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 
+#### Free text
+|\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
+|\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
+For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
+
 #### Date
 |date| - pipe, date, pipe, denotes date entry. It takes an optional id (e.g. |date|id=DATE1|) 
 
@@ -79,11 +84,6 @@ Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 
 #### Phone Number
 |tel| - denotes phone number entry. It takes a default pattern of (###)-###-####, which is the default placeholder as well. To set the default pattern, set the markdown to |tel|pattern=| to whatever pattern you would like. To set the default placeholder, set the markdown to |tel|placeholder=| to whatever placeholder you would like.
-
-#### Free text
-|\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
-|\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
-For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
 
 #### Email address
 |@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format. It takes an optional id (e.g. |email|id=EMAIL1|) 
