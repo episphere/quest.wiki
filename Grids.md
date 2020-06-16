@@ -21,7 +21,7 @@ or on a small screen
 for the responses, you could use square bracket to signify that multiple responses make be selected, as seen in the following example:
 
 `
-|grid|Directions for the page and a general introduction to the question|id=gridid|[ [ROW1QUESTIONID]  row one question text ;[ROW2QUESTIONID] row two question text; [ROW3QUESTIONID] row three question text;]|[1:response 1 text] [2:response 2 text] [3:repsonse 3 text]|
+|grid|id="grid_test2"|This is the text on the top like... During the past year, how many times do you the following activities|[ [TX1] Tie your shoes; [TX2] Chew Gum; [TX3] Hop on one foot;]|[1:Never] [2:less than Once per week] [3:less than once per day] [4: more than once per day]|
 `
 
 ![](https://episphere.github.io/docs/QuestScreenshots/testgrid2_large_factor.png)
