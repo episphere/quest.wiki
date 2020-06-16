@@ -78,8 +78,6 @@ Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 |SSNsm| - denotes a 4 digit social security number entry.  It takes a default pattern of ####. To set the default pattern, set the markdown to |SSN|pattern=| to whatever pattern you would like. To set the default placeholder, set the markdown to |SSN|placeholder=| to whatever placeholder you would like.
 
 #### Phone Number
-
-#### Phone Number
 |tel| - denotes phone number entry. It takes a default pattern of (###)-###-####, which is the default placeholder as well. To set the default pattern, set the markdown to |tel|pattern=| to whatever pattern you would like. To set the default placeholder, set the markdown to |tel|placeholder=| to whatever placeholder you would like.
 
 #### Free text
