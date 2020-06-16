@@ -1,4 +1,4 @@
-## creating a grid
+## Creating a Grid
 The syntax for a grid consists of the 5 parts separated by the pipe character "|".  The first part specifies that we are working with a grid.  The second is general text that is over the grid. The third part is the id of the grid, just like a question id. The fourth part is an array of questions, and the fifth part is the set of responses.  The response can either be a radio button or a checkbox.
 
 The syntax is
