@@ -66,17 +66,21 @@ The min or max can take a previous Variable Name from a previous number input. E
 Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 
 #### Date
-\_\_\/\_\_\/\_\_ - two underscores, slash, two underscores, slash, two underscores, denotes date entry.  The default is for a 4 digit year.
+|date| - pipe, date, pipe, denotes date entry. It takes an optional id (e.g. |date|id=DATE1|) 
 
 ### Time
-|time| - pipe, the word "time", and pipe should create an input type of time.
-it takes an optional id (e.g. |time|id=TIME1|) 
+|time| - pipe, the word "time", and pipe should create an input type of time. It takes an optional id (e.g. |time|id=TIME1|) 
 
 #### Social Security Number
-|###-##-####| - denotes social security number entry.  Format will accept both ###-##-#### and ######### inputs. Output is saved as 9 digits, dashes not included.
+|SSN| - denotes a 9 digit social security number entry.  It takes a default pattern of ###-##-####, which is the default placeholder as well. To set the default pattern, set the markdown to |SSN|pattern=| to whatever pattern you would like. To set the default placeholder, set the markdown to |SSN|placeholder=| to whatever placeholder you would like.
+
+#### Shortened Social Security Number
+|SSNsm| - denotes a 4 digit social security number entry.  It takes a default pattern of ####. To set the default pattern, set the markdown to |SSN|pattern=| to whatever pattern you would like. To set the default placeholder, set the markdown to |SSN|placeholder=| to whatever placeholder you would like.
 
 #### Phone Number
-(###)-###-#### - denotes phone number entry. Format will accept both (###)###-#### and ###-###-#### inputs.
+
+#### Phone Number
+|tel| - denotes phone number entry. It takes a default pattern of (###)-###-####, which is the default placeholder as well. To set the default pattern, set the markdown to |tel|pattern=| to whatever pattern you would like. To set the default placeholder, set the markdown to |tel|placeholder=| to whatever placeholder you would like.
 
 #### Free text
 |\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
@@ -84,7 +88,7 @@ it takes an optional id (e.g. |time|id=TIME1|)
 For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
 
 #### Email address
-|@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format.
+|@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format. It takes an optional id (e.g. |email|id=EMAIL1|) 
 
 ### Images
 |image|URL|height,width| - Pipe, image, pipe, the image URL (without https:// attached), and as an optional input of the height of the image and the width of the image and concluding with another pipe.
