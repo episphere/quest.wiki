@@ -34,6 +34,9 @@ allowed is 150, then 7777 = Don’t know.
 {$ID} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the id of the first question, preceded by a $, in curly brackets (e.g. {$A1}) into the text of the other question where the response should appear.
 Piped response can take optional text. Just add a : after the ID (e.g. {$A1:this is optional text}. If there is no value given for the id, the optional text will appear instead.
 
+### Conditional text
+|displayif=<condition>|text and piped reponses|
+
 ### Informational Pop-up
 |popup|buttonText|title|popupText| - To insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in buttonText followed by an optional title for the pop-up and the text to be included in the pop-up in brackets.
 
