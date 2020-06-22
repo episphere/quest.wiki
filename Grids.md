@@ -3,7 +3,7 @@ The syntax for a grid consists of the 5 parts separated by the pipe character "|
 
 The syntax is
 `
-|grid|Directions for the page and a general introduction to the question|id=gridid|[ [ROW1QUESTIONID]  row one question text ;[ROW2QUESTIONID] row two question text; [ROW3QUESTIONID] row three question text;]|(1:response 1 text) (2:response 2 text) (3:repsonse 3 text)|
+|grid|id=gridid|Directions for the page and a general introduction to the question|[ [ROW1QUESTIONID]  row one question text ;[ROW2QUESTIONID] row two question text; [ROW3QUESTIONID] row three question text;]|(1:response 1 text) (2:response 2 text) (3:repsonse 3 text)|
 `
 
 As seen in this specific example:
