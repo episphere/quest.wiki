@@ -157,3 +157,4 @@ This displayif has many known functions. They include:
 * greaterThanOrEqual
 * difference
 * percentDiff
+* isDefined
