@@ -146,10 +146,11 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 ## Looping Example 
 
 <pre>
-[NUMKIDS] Number of Children |__|__|numchildren|
+[NUMKIDS] Number of Children |__|__|id=numchildren|
 
 &lt;loop max=20&gt;
-[KIDNAME,displayif=greaterThanOrEqual(numchildren,#loop)] What is child # #loop's name? |__|kidsname|
-[KIDAGE,displayif=greaterThanOrEqual(numchildren,#loop)]  What is child # #loop's age? |__|__|kidsage|
+[KIDNAME|firstquestion=#loop loopmax=numchildren|] What is child # #loop's name? |__|id=kidsname|
+[KIDAGE,displayif=greaterThanOrEqual(numchildren,#loop)]  What is child # #loop's age? |__|__|id=kidsage|
+< -> _CONTINUE >
 &lt;/loop&gt;
 </pre>
