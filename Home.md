@@ -1,4 +1,4 @@
-## Welcome to the quest wiki!
+## Welcome to the Quest Wiki!
 <br>
 QUEST – Questionnaire App – Documentation
 v0.6
