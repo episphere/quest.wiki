@@ -74,7 +74,7 @@ Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
 
 ### One or the Other (XOR)
-In order to create a response that is only able to be answered one or the other, the text response input needs to have an attribute called xor and a unique ID. (e.g. |\_\_|\_\_|xor=Q1 id=Q1_A| and the second element |\_\_|\_\_|xor=Q1 id=Q1_B|
+In order to create a response that is only able to be answered one or the other, the text response input needs to have an attribute called xor and a unique ID. (e.g. |\_\_|\_\_|xor=Q1 id=Q1_A| and the second element |\_\_|\_\_|xor=Q1 id=Q1_B|)
 
 #### Date
 |date| - pipe, date, pipe, denotes date entry. It takes an optional id (e.g. |date|id=DATE1|) 
