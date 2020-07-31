@@ -133,7 +133,28 @@ This more complicated case is easily viewed as a tree.  Starting with [Q1] as th
 
 The quest app models a questionnaire as a tree.  When the skip logic doesn't specify the next question, the default is to go to the following question in the markdown.  Whereas you can _always_ specify the skip logic, only using skip logic when necessary is probably best practice.
 
-# show question if...
+# Conditional If
+Sometimes there is a certain condition that needs to be met in order to go to the next question. Using the if= syntax, the user is able to skip to a question based on when a previous condition is met. The user is also able to skip to another question if that condition is not met.
+
+[Q1] Do you like blue?
+(1) Yes
+(2) No
+
+[Q2] Do you like red?
+(1) Yes
+(2) No
+< |if=and(equals(Q1,1),equals(Q2,1))| -> Q4 >
+
+[Q3] Do you like yellow?
+(1) Yes
+(2) No
+< -> Q5 >
+
+[Q4] You might like purple since you like Blue and Red!
+
+[Q5,end] Thank you for taking the survey!
+
+# Show Question If...
 Another way to "skip" a question is using the displayif argument.  This allows up to skip questions based on the value of previous response.  Consider a long questionnaire a question near the end depends on a question at the beginning.  Our arrow based skip logic fails. We chose to use a displayif to handle this case. As in this example.
 
 ```
