@@ -136,6 +136,7 @@ The quest app models a questionnaire as a tree.  When the skip logic doesn't spe
 # Conditional If
 Sometimes there is a certain condition that needs to be met in order to go to the next question. Using the if= syntax, the user is able to skip to a question based on when a previous condition is met. The user is also able to skip to another question if that condition is not met.
 
+```
 [Q1] Do you like blue?
 (1) Yes
 (2) No
@@ -153,6 +154,7 @@ Sometimes there is a certain condition that needs to be met in order to go to th
 [Q4] You might like purple since you like Blue and Red!
 
 [Q5,end] Thank you for taking the survey!
+```
 
 # Show Question If...
 Another way to "skip" a question is using the displayif argument.  This allows up to skip questions based on the value of previous response.  Consider a long questionnaire a question near the end depends on a question at the beginning.  Our arrow based skip logic fails. We chose to use a displayif to handle this case. As in this example.
