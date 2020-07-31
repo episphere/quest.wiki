@@ -156,6 +156,8 @@ Sometimes there is a certain condition that needs to be met in order to go to th
 [Q5,end] Thank you for taking the survey!
 ```
 
+In this example, if the user chose Yes (1) for the first two questions, they would skip to question [Q4]. Else, the user would go from questions [Q1] -> [Q2] -> [Q3] -> [Q5].
+
 # Show Question If...
 Another way to "skip" a question is using the displayif argument.  This allows up to skip questions based on the value of previous response.  Consider a long questionnaire a question near the end depends on a question at the beginning.  Our arrow based skip logic fails. We chose to use a displayif to handle this case. As in this example.
 
