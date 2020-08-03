@@ -183,3 +183,4 @@ This displayif has many known functions. They include:
 * difference
 * percentDiff
 * isDefined
+* numberOfChoicesSelected
