@@ -35,7 +35,7 @@ allowed is 150, then 7777 = Don’t know.
 Piped response can take optional text. Just add a : after the ID (e.g. {$A1:this is optional text}. If there is no value given for the id, the optional text will appear instead.
 
 ### Conditional text
-|displayif=<condition>|text and piped reponses|
+|displayif= \<condition\>|text and piped reponses|
 
 ### Informational Pop-up
 |popup|buttonText|title|popupText| - To insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in buttonText followed by an optional title for the pop-up and the text to be included in the pop-up in brackets.
