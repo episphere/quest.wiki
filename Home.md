@@ -22,10 +22,10 @@ allowed is 150, then 7777 = Don’t know.
 [TEXT], [TEXT#] – Brackets enclosing all upper-case text indicates the beginning of a text section (e.g. background information, directions) or a question.  Numbers and underscores may be included, but there can be no spaces (e.g. A1, BQBCK_AGE_V1R0, INTRO).  Text sections that are followed by response options will be read by the QUEST app as questions.  Text included in the brackets will be used as the name for that question should it be referred to in other questions (i.e. for applying skip logic or piping an answer given for one question into the text of another question) and for the variable name for that question in the output. Text sections may contain spaces between paragraphs.  A new text section or question will not be created until indicated as described above.
 
 ### Answer required
-[TEXT!], [TEXT#!] - An ! following the text between brackets indicating a question is used when that question must be answered in order for the participant to move on to the next question.  Also referred to as a hard edit.
+[TEXT!], [TEXT#!] - An ! following the text between brackets indicating a question is used when that question must be answered in order for the participant to move on to the next question.  Also referred to as a **hard edit**.
 
 ### Answer prompt
-[TEXT?], [TEXT#?] - A ? following the text between brackets indicating a question is used if a prompt to answer the question, should the participant skip, is wanted.  Also referred to as a soft edit.  The participant will still be allowed to move on to the next question even if the current question is unanswered. 
+[TEXT?], [TEXT#?] - A ? following the text between brackets indicating a question is used if a prompt to answer the question, should the participant skip, is wanted.  Also referred to as a **soft edit**.  The participant will still be allowed to move on to the next question even if the current question is unanswered. 
 
 ### Skip logic
 -> TEXT – Skip logic is indicated with an arrow after the response variable to which the skip logic is applied.  The text following the arrow is the name of the question displayed if the indicated response variable is selected. 
