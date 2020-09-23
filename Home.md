@@ -51,9 +51,6 @@ Example:
 #### Select many
 [#], [Text], [Text#] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  Numbers, text, and underscores may be used in between the brackets in any combination as long as it’s a single string.  Strings included between brackets will be used as the variable name for the output indicating selection of individual response options.  Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. This is also referred to as a **check box**.
 
-#### Categorical free text responses
-[textbox: VARIABLE_NAME] – Added at the end of a response option will display a follow-up text box if that response option is selected (e.g. Other: Specify, None of these fully describe me: Please describe).  The text box will only be displayed to the participant if that response option is selected.  The variable name indicated will be the text response variable name in the output. Note, length of response is indeterminate unless otherwise specified.
-
 ### Numeric and free text responses
 
 #### Numeric
@@ -71,7 +68,9 @@ Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 #### Free text
 |\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
 |\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
-For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name.
+For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name. Note, length of response is indeterminate unless otherwise specified.
+
+[textbox: VARIABLE_NAME] - Bracket, the word "textbox", colon, Variable Name, bracket indicates a free texr response that may wrap around multiple lines
 
 ### One or the Other (XOR)
 In order to create a response that is only able to be answered one or the other, the text response input needs to have an attribute called xor and a unique ID. (e.g. |\_\_|\_\_|xor=Q1 id=Q1_A| and the second element |\_\_|\_\_|xor=Q1 id=Q1_B|)
