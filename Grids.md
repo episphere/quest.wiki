@@ -25,3 +25,20 @@ for the responses, you could use square bracket to signify that multiple respons
 `
 
 ![](https://episphere.github.io/docs/QuestScreenshots/testgrid2_large_factor.png)
+
+displayif for grids:
+
+[SEX] Later questions in this survey will ask about surgeries and medical procedures. We want to make sure that you are asked the right questions. 
+Please select the body parts that you were born with.
+[1] Penis
+[2] Testes
+[3] Prostate 
+[4] Vagina
+[5] Cervix
+[6] Uterus
+[7] Ovaries
+[8] Fallopian Tubes
+
+|grid|id="grid_SECSM" displayif=equals(SEX,3)|People in Household|[ [SECSMA,displayif=equals(SEX,1)] Birth to 5 years of age; [SECSMB] Ages 6 to 10; [SECSMC] Ages 11 to 14; [SECSMD] Ages 15 to 17;]|(1:Every day, at least 2 hours each day
+) (2:Every day, less than 2 hours each day
+) (3:Most days of the week) (4:A few days per week) (5:One day per week) (6: A few days per month) (7: One day per month) (8:  few days per year) (9: Never)|
