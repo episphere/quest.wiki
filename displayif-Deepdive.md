@@ -23,7 +23,10 @@ where a b c are predicates, you can do:
 <pre><code>
 and(and(a,b),c)
 </code></pre>
-
+Further more a,b,c can be its own predicate, so it can be expanded to:
+<pre><code>
+and(and(equals(VAR1,1),or(equals(VAR2,2),equals(VAR3,3))),and(equals(VAR4,4),equals(VAR5,5)))
+</code></pre>
 
 # Example 1:
 Given requirement:
