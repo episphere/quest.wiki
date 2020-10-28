@@ -39,3 +39,15 @@ displayif implementation
 <pre><code>
 displayif=or(equals(SEX,2),and(equals(SEX,3),or(equals(SEX2,6),equals(SEX2,7)))
 </code></pre>
+
+
+# Example 2:
+Given requirement:
+<pre><code>
+> DISPLAY IF:
+> SEX = 01 AND GENDER IS ANY OF(02,04,05,06)
+</code></pre>
+displayif implementation
+<pre><code>
+displayif=and(or(equals(SEX,1),equals(SEX,3)),or(or(equals(GENDER,2),equals(GENDER,4)),or(equals(GENDER,5),equals(GENDER,6))))
+</code></pre>
