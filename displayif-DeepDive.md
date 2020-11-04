@@ -11,7 +11,7 @@ displayif=equals(ABC,3)
 displayif=equals(ABC,"abc")
 displayif=equals(ABC,true)
 
-You can use equals(ABC,false) to create a NOT statement. For example equals(equals(DEF,"abc"),false)
+You can use equals(TRUE-PREDICATE,false) to create a NOT statement. For example equals(equals(DEF,"abc"),false)
 is equivariant to DEF!="abc"
 </code></pre>
 
