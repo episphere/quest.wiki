@@ -14,7 +14,7 @@ displayif=equals(ABC,true)
 You can use equals(TRUE-PREDICATE,false) to create a NOT statement. For example equals(equals(DEF,"abc"),false)
 is equivariant to DEF!="abc"
 </code></pre>
-
+* doesNotEqual(x,y)
 * lessThan(x,y)
 * lessThanOrEqual(x,y)
 * greaterThan(x,y)
