@@ -22,6 +22,13 @@ is equivariant to DEF!="abc"
 * difference(x,y)
 * percentDiff(x,y)
 * isDefined(x,y)
+
+<pre><code>
+isDefined returns the value of X if it exists, otherwise it returns Y
+to check if a field exists use this syntax:
+doesNotEqual(isDefined(STNUM,-1),-1)
+</code></pre>
+
 * isNotDefined(x,y)
 * numberOfChoicesSelected(x)
 
