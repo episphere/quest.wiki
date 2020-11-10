@@ -29,7 +29,6 @@ to check if a field exists use this syntax:
 doesNotEqual(isDefined(STNUM,-1),-1)
 </code></pre>
 
-* isNotDefined(x,y)
 * numberOfChoicesSelected(x)
 
 The methods in displayif only accept 2 input values, however they can be nested.
