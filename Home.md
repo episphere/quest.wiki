@@ -80,7 +80,8 @@ In order to create a response that is only able to be answered one or the other,
 
 #### Date
 |date| - pipe, the word "date", pipe, denotes date entry. It takes an optional id (e.g. |date|id=DATE1|) 
-`_TODAY_ is a reserved word for displayIf involving dates. It will return the current date, timezone adjusted, in the format of YYYY-MM-DD that can be used to compare against the date pope`
+<br>
+`_TODAY_` is a reserved word for displayIf involving dates. It will return the current date, timezone adjusted, in the format of YYYY-MM-DD that can be used to compare against the date pope
 
 
 #### Time
