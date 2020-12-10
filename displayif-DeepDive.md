@@ -10,6 +10,7 @@ equals takes 3 types of values, numbers, strings or true/false
 displayif=equals(ABC,3)
 displayif=equals(ABC,"abc")
 displayif=equals(ABC,true)
+displayif=equals(ABC,_TODAY_) 
 
 You can use equals(PREDICATE,false) to create a NOT statement. For example equals(equals(DEF,"abc"),false)
 is equivariant to DEF!="abc"
