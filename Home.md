@@ -40,6 +40,22 @@ Piped response can take optional text. Just add a : after the ID (e.g. {$A1:this
 Example: 
 |displayif=equals(SEX,1)|Since you said Sex = 1, this is the example text to be displayed|
 
+### Conditional Questions
+!|displayif= \<condition\>|text and questions|! - Pipe, displayif=, the condition that is required, pipe, the text that the user would like to be displayed, pipe indicates a conditional text or questions.
+
+Example: 
+```
+[SEX!] What was your biological sex assigned at birth? 
+(1) Female
+(2) Male 
+(3) Intersex or other 
+
+
+[SEX2] 
+!|displayif=equals(SEX,1)|Please select the female body parts that you were born with. |__|id=femalebody| |!
+!|displayif=equals(SEX,2)|Please select the male body parts that you were born with. |__|id=malebody| |!
+```
+
 ### Informational Pop-up
 |popup|buttonText|title|popupText| - Pipe, popup, pipe, Button text, pipe, Title, pipe, Popup text, pipe to insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in buttonText followed by an optional title for the pop-up and the text to be included in the pop-up in brackets.
 
