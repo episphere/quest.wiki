@@ -42,3 +42,9 @@ Please select the body parts that you were born with.
 |grid|id="grid_SECSM" displayif=equals(SEX,3)|People in Household|[ [SECSMA,displayif=equals(SEX,1)] Birth to 5 years of age; [SECSMB] Ages 6 to 10; [SECSMC] Ages 11 to 14; [SECSMD] Ages 15 to 17;]|(1:Every day, at least 2 hours each day
 ) (2:Every day, less than 2 hours each day
 ) (3:Most days of the week) (4:A few days per week) (5:One day per week) (6: A few days per month) (7: One day per month) (8:  few days per year) (9: Never)|
+
+## Soft and Hard edit modals
+You can add soft or hard edits to grids by adding ! or ? at the like so |grid!|
+```
+|grid?|id=gridid|Directions for the page and a general introduction to the question|[ [ROW1QUESTIONID]  row one question text ;[ROW2QUESTIONID] row two question text; [ROW3QUESTIONID] row three question text;]|(1:response 1 text) (2:response 2 text) (3:repsonse 3 text)|
+```
