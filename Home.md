@@ -34,6 +34,11 @@ allowed is 150, then 7777 = Don’t know.
 {$ID} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the id of the first question, preceded by a $, in curly brackets (e.g. {$A1}) into the text of the other question where the response should appear.
 Piped response can take optional text. Just add a : after the ID (e.g. {$A1:this is optional text}. If there is no value given for the id, the optional text will appear instead.
 
+### Piped input response
+{$u:ID} – This allows for piped variable from inputs into quest. For example: ```{"AGE":"55"}``` is the input value. To display this please use ```
+[Q1]
+You are {$u:AGE} years old.```
+
 ### Conditional text
 |displayif= \<condition\>|text and piped reponses| - Pipe, displayif=, the condition that is required, pipe, the text that the user would like to be displayed, pipe indicates a conditional text.
 
