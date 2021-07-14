@@ -16,7 +16,6 @@ allowed is 150, then 7777 = Don’t know.
 
 3.	#YN following a question indicates binary, 0 = No, 1 = Yes, response options.
 4.	#YNP following a question indicates 0 = No, 1 = Yes, 99 = Prefer not to answer, response options.
-5.	(99) or [99] preceding a response, indicates that if selected all other previously selected responses will be cleared.
 ## Syntax
 ### Text or question
 [TEXT], [TEXT#] – Brackets enclosing all upper-case text indicates the beginning of a text section (e.g. background information, directions) or a question.  Numbers and underscores may be included, but there can be no spaces (e.g. A1, BQBCK_AGE_V1R0, INTRO).  Text sections that are followed by response options will be read by the QUEST app as questions.  Text included in the brackets will be used as the name for that question should it be referred to in other questions (i.e. for applying skip logic or piping an answer given for one question into the text of another question) and for the variable name for that question in the output. Text sections may contain spaces between paragraphs.  A new text section or question will not be created until indicated as described above.
@@ -73,7 +72,7 @@ Example:
 (#) - Parenthesis preceding response options indicate that only one option may be selected. This is also referred to as a **radio button**.  
 
 #### Select many
-[#], [Text], [Text#] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  Numbers, text, and underscores may be used in between the brackets in any combination as long as it’s a single string.  Strings included between brackets will be used as the variable name for the output indicating selection of individual response options.  Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. This is also referred to as a **check box**.
+[#], [#*] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  The number can be followed by an asterisk (star) that mean if selected all other selections are cleared. Selecting any other option will clear the selection with an asterisk. Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. This is also referred to as a **check box**.
 
 ### Numeric and free text responses
 
