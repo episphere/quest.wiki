@@ -64,7 +64,9 @@ Example:
 |popup|buttonText|title|popupText| - Pipe, popup, pipe, Button text, pipe, Title, pipe, Popup text, pipe to insert an informational pop-up button and associated text into a question or other text block insert the name of the button (e.g. information, definition, term to be defined) in buttonText followed by an optional title for the pop-up and the text to be included in the pop-up in brackets.
 
 Example:   
+```
 |popup|Example|Title|Here is the pop-up text|
+```
 
 ### Categorical responses
 
@@ -73,6 +75,21 @@ Example:
 
 #### Select many
 [#], [#*] – Brackets preceding response options indicate multiple options may be selected (i.e. Select All That Apply questions).  The number can be followed by an asterisk (star) that mean if selected all other selections are cleared. Selecting any other option will clear the selection with an asterisk. Selection of an option will be recorded as a binary (1 = Selected, 0 = Not Selected) in the output for that question. This is also referred to as a **check box**.
+
+Example: 
+```
+[CONTINENTS] I have lived in the following continents
+[12] North America
+[13] South America
+[14] Africa
+[15] Asia
+[16] Australia
+[17] Europe
+[18] Other
+[19*] I prefer not to answer
+```
+In this question if the user selects _I prefer not to answer_, all other selected responses are de-selected.
+
 
 ### Numeric and free text responses
 
