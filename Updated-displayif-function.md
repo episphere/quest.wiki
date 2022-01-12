@@ -3,6 +3,8 @@ In order to simplify using the displayif logic, we have started using [math.js](
 **If you do not start you logic with one of these functions, you cannot use ANY of them and you cannot mix the old functions with these
 new functions.**
 
+These functions should check if a value is either in the DOM or in the previously filled values.  So the current module should check the responses of previous modules (if you passed the old values in).
+
 Here is a list of the new functions:
 
 <dl>
