@@ -1,4 +1,9 @@
-In order to simplify using the displayif logic, we have started using [math.js](https://mathjs.org/) the evaluate the display if logic.  In order to use the new functionality, you must start your displayif with one of the new functions.  Here is a list of the new functions:
+In order to simplify using the displayif logic, we have started using [math.js](https://mathjs.org/) the evaluate the display if logic.  In order to use the new functionality, you must start your displayif with one of the new functions.  
+
+**If you do not start you logic with one of these functions, you cannot use ANY of them and you cannot mix the old functions with these
+new functions.**
+
+Here is a list of the new functions:
 
 <dl>
 <dt>exists("elementid")</dt>
