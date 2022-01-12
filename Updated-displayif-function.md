@@ -23,7 +23,21 @@ In order to simplify using the displayif logic, we have started using [math.js](
 <dt>valueIsOneOf("elementid","value1","value2",... )</dt>
 <dd>Returns true if the value of the element with id=elementid is one of the values provided.  See valueEquals</dd>
 
+<dt>isSelected(id)</dt>
+<dd>Returns true if the value of the element with id=elementid is selected. <strong>Warning: Currently, this looks in the DOM for the element id.  Try to only use it for the current question.  To speed up quest, we would like only parse the current question.  The id make not exist once you move to the next question.  This issue may or may not be resolved when we make the change.</strong> </dd>
 
+<dt>someSelected("id1","id2"...)</dt>
+<dd>Returns true if any of the element values passed in are selected. See the warning in <strong>isSelected(id)</strong></dd>
 
+<dt>valueOrDefault("x","id1","id2"...)</dt>
+<dd>if x exist, return the value of x. Otherwise, work through the other ids looking for a valid value.  If not of the ids have a valid value, return the last id as string value. 
+
+<pre>
+[Q1] 
+Age |__|__|id=YEARSOLD min=0 max=valueOrDefault("AGE","age",99)|
+
+[END] Thank you
+</pre>
+In the example above, since both AGE and age are not defined, the value 99 is returned as the max for the age. Had either AGE or age been defined, the appropriate value would have been returned.
+</dd>
 </dl>
-
