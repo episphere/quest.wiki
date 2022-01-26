@@ -199,3 +199,5 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 < -> _CONTINUE >
 &lt;/loop&gt;
 </pre>
+
+[END] Thank you
