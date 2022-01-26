@@ -194,8 +194,8 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 [NUMKIDS] Number of Children |__|__|id=numchildren|
 
 &lt;loop max=20&gt;
-[KIDNAME|firstquestion=#loop loopmax=numchildren|] What is child # #loop's name? |__|id=kidsname|
-[KIDAGE]  What is child # #loop's age? |__|__|id=kidsage|
+[KIDNAME|firstquestion=#loop loopmax=numchildren|] What your {##} child's  name? |__|id=kidsname|
+[KIDAGE]  What is  child # #loop's ({$KIDNAME}'s) age? |__|__|id=kidsage|
 < -> _CONTINUE >
 &lt;/loop&gt;
 </pre>
