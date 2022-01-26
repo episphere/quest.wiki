@@ -198,6 +198,6 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 [KIDAGE]  What is  child # #loop's ({$KIDNAME}'s) age? |__|__|id=kidsage|
 < -> _CONTINUE >
 &lt;/loop&gt;
+[END] Thank you
 </pre>
 
-[END] Thank you
