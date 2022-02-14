@@ -33,6 +33,11 @@ allowed is 150, then 7777 = Don’t know.
 {$ID} – To pipe a response from one question (e.g. A1) into the text of another question (e.g. A2) insert the id of the first question, preceded by a $, in curly brackets (e.g. {$A1}) into the text of the other question where the response should appear.
 Piped response can take optional text. Just add a : after the ID (e.g. {$A1:this is optional text}. If there is no value given for the id, the optional text will appear instead.
 
+### Date Macros
+#currentYear - Is replaced with the current year in a question.
+#currentMonth - Is replaced with a numerical representation of the current month. Jan=1 ... Dec=12
+#currentMonthStr - Is replaced with a 3 letter representation of the current month. Jan, Feb, ..., Dec
+
 ### Piped input response
 {$u:ID} – This allows for piped variable from inputs into quest. For example: ```{"AGE":"55"}``` is the input value. To display this please use ```
 [Q1]
