@@ -1,11 +1,10 @@
 In order to simplify using the displayif logic, we have started using [math.js](https://mathjs.org/) the evaluate the display if logic.  In order to use the new functionality, you must start your displayif with one of the new functions.  
 
-**If you do not start you logic with one of these functions, you cannot use ANY of them and you cannot mix the old functions with these
-new functions.**
+** you cannot mix the old functions with these new functions.**
 
 These functions should check if a value is either in the DOM or in the previously filled values.  So the current module should check the responses of previous modules (if you passed the old values in).
 
-Here is a list of the new functions:
+## List of the new functions:
 
 <dl>
 <dt>exists("elementid")</dt>
@@ -48,3 +47,15 @@ Age |__|__|id=YEARSOLD min=0 max=valueOrDefault("AGE","age",99)|
 In the example above, since both AGE and age are not defined, the value 99 is returned as the max for the age. Had either AGE or age been defined, the appropriate value would have been returned.
 </dd>
 </dl>
+
+## Handling simple math
+Since we are using math.js, simple math is available.  However, it may not be available in all cases because the markdown is heavily processed before calling math.js AND because the markdown is only evaluated by math.js in special cases.  We specifically check that the markdown contains either a [_new_ function]() 
+
+Three cases where the markdown is evaluated are in the 1) displayIf and for numeric 2)input min and 3) max checking.  Other cases may arise as needing.  Here is an example, the logic is that if you are 22 in in 2022, you could have been born in 2000 -- if your birthday passed -- or in 1999 -- if you have not had your birthday yet.
+
+```
+[Q1] How old are you? |__|__|min=10 max=125|
+
+[Q2] What year where you born? |__|__|min=#currentYear-_value('Q1')-1 max=#currentYear-_value('Q1')|
+```
+
