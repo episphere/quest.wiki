@@ -1,6 +1,6 @@
 In order to simplify using the displayif logic, we have started using [math.js](https://mathjs.org/) the evaluate the display if logic.  ~In order to use the new functionality, you must start your displayif with one of the new functions.~  
 
-** you cannot mix the old functions with these new functions.**
+_**You cannot mix the old functions with these new functions.**_
 
 These functions should check if a value is either in the DOM or in the previously filled values.  So the current module should check the responses of previous modules (if you passed the old values in).
 
