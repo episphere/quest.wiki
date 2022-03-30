@@ -49,7 +49,7 @@ In the example above, since both AGE and age are not defined, the value 99 is re
 </dl>
 
 ## Handling simple math
-Since we are using math.js, simple math is available.  However, it may not be available in all cases because the markdown is heavily processed before calling math.js AND because the markdown is only evaluated by math.js in special cases.  We specifically check that the markdown contains either a [_new_ function](#list-of-the-new-functions) 
+Since we are using math.js, simple math is available.  However, it may not be available in all cases because the markdown is heavily processed before calling math.js AND because the markdown is only evaluated by math.js in special cases.  We specifically check that the markdown contains either a [_math.js backed function_](#list-of-the-new-functions) or only basic math operators (+, -, /, *)
 
 Three cases where the markdown is evaluated are in the 1) displayIf and for numeric 2)input min and 3) max checking.  Other cases may arise as needing.  Here is an example, the logic is that if you are 22 in in 2022, you could have been born in 2000 -- if your birthday passed -- or in 1999 -- if you have not had your birthday yet.
 
