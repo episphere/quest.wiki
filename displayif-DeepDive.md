@@ -1,4 +1,11 @@
+**If you are creating a new module, please use the [function implemented using math.js](Updated-displayif-function)**
+
+This page describes the original knownFunctions that are no longer supported.
+***
+
 # Known Functions
+
+
 This displayif has many known functions. They include:
 
 * and(x,y)
