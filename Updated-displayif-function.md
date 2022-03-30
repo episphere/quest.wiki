@@ -1,4 +1,4 @@
-In order to simplify using the displayif logic, we have started using [math.js](https://mathjs.org/) the evaluate the display if logic.  In order to use the new functionality, you must start your displayif with one of the new functions.  
+In order to simplify using the displayif logic, we have started using [math.js](https://mathjs.org/) the evaluate the display if logic.  ~In order to use the new functionality, you must start your displayif with one of the new functions.~  
 
 ** you cannot mix the old functions with these new functions.**
 
