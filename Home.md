@@ -142,7 +142,7 @@ In order to create a response that is only able to be answered one or the other,
 |@| - Pipe, @, pipe, indicates an email address and entries are checked for a valid email format. It takes an optional id (e.g. |email|id=EMAIL1|) 
 
 #### Hidden variables
-|hidden|id=ID value=value| creates hidden variable that gets sent when the user see a question.
+|hidden|id=ID| creates hidden variable that gets set to "true" when the user see a question.  If the user backs out of a question, the hidden value is cleared.
 
 #### Images
 |image|URL|height,width| - Pipe, image, pipe, the image URL (without https:// attached), and as an optional input of the height of the image and the width of the image and concluding with another pipe.
