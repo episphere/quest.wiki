@@ -111,7 +111,8 @@ The min or max can take a previous Variable Name from a previous number input. E
 Combined, every thing should look like |\_\_|\_\_|id=VARNAME min=0 max=100|
 
 #### Free text
-|\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. <br>
+|\_\_| - Pipe, underscore, underscore, pipe, indicates a free text response that is limited to a single line.  **Note**, length of line is indeterminate unless otherwise specified. 
+You can limit the length of the text using |\_\_|minlen=5 maxlen=10|. The minlen should be less or equal to the maxlen.  In the example, the value must be text with a length of 5 to 10 characters inclusively.<br>
 |\_\_\_| - Pipe, underscore, underscore, underscore, pipe, indicates a free text response that may wrap around to multiple lines.  Note, length of response is indeterminate unless otherwise specified.
 For all numeric and free text responses that are not part of a categorical response, the variable name for the response in the output is the same as the question name. Note, length of response is indeterminate unless otherwise specified.
 
