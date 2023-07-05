@@ -23,11 +23,31 @@ These functions should check if a value is either in the DOM or in the previousl
 <dt>allExist("elementid1","elementid2",...)</dt>
 <dd>The allExist function returns true if every of the elements exist (see exists("elementid"))</dd>
 
-<dt>valueEquals("elementid","value")</dt>
+<dt>equals("elementid","value")<br>
+valueEquals("elementid","value")</dt>
 <dd>Returns true if the value of the element with id=elementid equals value.  If no value is provided, the function returns false</dd>
 
 <dt>valueIsOneOf("elementid","value1","value2",... )</dt>
 <dd>Returns true if the value of the element with id=elementid is one of the values provided.  See valueEquals</dd>
+
+<dt>valueIsBetween: function (lowerLimit, upperLimit, ...ids)</dt>
+<dd>checks that the value of id is between the lower and upper limits.  If more than 1 id is given, all of the ids are passed into <b>valueOrDefault</b> to select the appropriate value</dd>
+
+<dt>existingValues(...args)</dt>
+<dd> This function returns a string of all the values where a condition is true along with an option separator.  The arguments to this function are pairs of predicates (True/False functions) and values.  Here is an example:<br>
+<pre>
+existingValues(exists("ID1"),"ID1 exists",exists("ID2"), sep=" | ")
+</pre>
+which returns the string:
+<pre>ID1 exists | ID2 exists</pre>
+</dd>
+
+<dt>valueLength(id)</dt>
+<dd>If the value of id is a string, returns the number of characters in the value.  Otherwise, returns -1</dd>
+
+<dt>dateCompare(month1,year1,month2,year2)</dt>
+<dd>Compares the dates month1/year1 to month2/year2. If date1 is earlier, return -1, If date2 is earlier, return 1. If the dates
+are the same, return 0.  Dates must be numeric.  <b>Months go from 0 (Jan) to 11 (Dec)</b>.  This is the browser default counting, not quest choosing.</dd>
 
 <dt>isSelected(id)</dt>
 <dd>Returns true if the value of the element with id=elementid is selected. <strong>Warning: Currently, this looks in the DOM for the element id.  Try to only use it for the current question.  To speed up quest, we would like only parse the current question.  The id make not exist once you move to the next question.  This issue may or may not be resolved when we make the change.</strong> </dd>
@@ -35,8 +55,16 @@ These functions should check if a value is either in the DOM or in the previousl
 <dt>someSelected("id1","id2"...)</dt>
 <dd>Returns true if any of the element values passed in are selected. See the warning in <strong>isSelected(id)</strong></dd>
 
+<dt>selectionCount("id")</dt>
+<dd> Assuming that you have a select all that apply question, this returns the number of options selected. See the warning in <strong>isSelected(id)</strong></dd>
+
 <dt>valueOrDefault("x","id1","id2"...)</dt>
 <dd>if x exist, return the value of x. Otherwise, work through the other ids looking for a valid value.  If not of the ids have a valid value, return the last id as string value. 
+
+<dt>loopValueIsOneOf(id,...values)</dt>
+<dd>for an id that is in a loop, does the response for any iteration of the loop contain any of the values.</dd>
+<dt>gridValueIsOneOf(gridId,...values)</dt>
+<dd>for an grid, does the response for any iteration of the loop contain any of the values.</dd>
 
 <pre>
 [Q1] 
