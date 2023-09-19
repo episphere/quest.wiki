@@ -212,7 +212,7 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 
 
 
-Here is another example.  Notice that there are vertical bars surrounding the loop arguments in the first loop question.  Also notice that the first question allows you to ask follow up questions, but when you are finished asking the follow up questions you always go to SIBCONF.  To avoid printing the SIBCONF question we need the displayif argument.  Dont use <#NR -> _CONTINUE> because after continuing you will go to SIBCONF multiple times!
+Here is another example.  Notice that there are vertical bars surrounding the loop arguments in the first loop question.  Also notice that the first question allows you to ask follow up questions, but when you are finished asking the follow up questions you always go to SIBCONF.  To avoid printing the SIBCONF question we need the displayif argument.  Dont use `<#NR -> _CONTINUE>` because after continuing you will go to SIBCONF multiple times!
 
 ```
 [NUMSIBS] How many siblings do you have |__|__|id=numsibs|
