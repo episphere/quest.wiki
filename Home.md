@@ -210,3 +210,31 @@ Output for Sam Smith, a 38-year-old pet owner who selected Dogs, Fish, and Other
 [END] Thank you
 </pre>
 
+
+
+Here is another example.  Notice that there are vertical bars surrounding the loop arguments in the first loop question.  Also notice that the first question allows you to ask follow up questions, but when you are finished asking the follow up questions you always go to SIBCONF.  To avoid printing the SIBCONF question we need the displayif argument.  Dont use <#NR -> _CONTINUE> because after continuing you will go to SIBCONF multiple times!
+
+```
+[NUMSIBS] How many siblings do you have |__|__|id=numsibs|
+ 
+<loop max=20>
+ 
+[D_814510313|firstquestion=#loop loopmax=numsibs|] Which type(s) of <b>cancer</b> Did your {##} sibling have? Select all that apply.
+[939782495] Anal -> D_259397450
+[135725957] Bladder -> D_528753070
+[518416174] Brain -> D_683981980
+<->SIBCONF>
+ 
+[D_259397450?] How old was your {##} sibling when they were <b>first</b> told by a doctor or other health professional that they have or had <b>anal cancer</b>?<br/>
+|__|__|__|xor=MOMCANC3A id=D_206625031 min=0 max=valueOrDefault("D_378988419","D_807765962",125) | Age at diagnosis
+ 
+[D_528753070?] How old was your {##} sibling when they were <b>first</b> told by a doctor or other health professional that they have or had <b>bladder cancer</b>?<br/>
+|__|__|__| xor=MOMCANC3B id=D_206625031 min=0 max=valueOrDefault("D_378988419","D_807765962",125)| Age at diagnosis
+ 
+[D_683981980?] How old was your {##} sibling when they were <b>first</b> told by a doctor or other health professional that they have or had <b>brain cancer</b>?<br/>
+|__|__|__|xor=MOMCANC3C id=D_206625031 min=0 max=valueOrDefault("D_378988419","D_807765962",125)| Age at diagnosis
+ 
+[SIBCONF,displayif=selectionCount("D_814510313")>0] CONFIRM...
+</loop>
+[END] All done
+```
