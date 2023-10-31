@@ -152,6 +152,14 @@ In order to create a response that is only able to be answered one or the other,
 
 |SSN|id='mySSN' confirm='confirmSSN'| -- Creates a SSN entry and compares the input value to |SSN|id="confirmSSN"|.  If the second element does not exist, a warning appears in the developer panel, and no confirmation occurs.
 
+```
+[H1] SSN Please: |SSN|id=lala confirm=lili|
+
+SSN again: |SSN|id=lili|
+
+[END] The End
+```
+
 ### Looping [advanced]
 The questionnaire doesn't actually loop, but rather unrolls the loop.  The &lt;loop&gt; tag writes out the questions within the tag "max" times.  The question Id are changed from QID to QID_#.  A variable #loop, the loop index, is defined starting with the value of 1 for the first iteration of the loop. The displayif tag must be used in all questions within the loop to prevent questions from being displayed after the loop is completed.  Typically, a question before the loop will provide the number of iterations.
 
