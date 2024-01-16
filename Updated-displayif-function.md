@@ -14,7 +14,7 @@ These functions should check if a value is either in the DOM or in the previousl
 <dd>The doesNotExist function looks for a response with id=elementid and returns true if the element does not exist or if the element is not selected or has the response has a length of 0 characters</dd>
 
 <dt>noneExist("elementid1","elementid2",...)</dt>
-<dd>The noneExist function returns true if all of the provided ids exists (see doesNotExist("elementid"))</dd>
+<dd>The noneExist function returns true if none of the provided ids exists (see doesNotExist("elementid"))</dd>
 
 <dt>someExist("elementid1","elementid2",...)</dt>
 <dd>The someExist function returns true if at least one of the elements exist (see exists("elementid"))</dd>
