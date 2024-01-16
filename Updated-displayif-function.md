@@ -63,8 +63,8 @@ are the same, return 0.  Dates must be numeric.  <b>Months go from 0 (Jan) to 11
 
 <dt>loopValueIsOneOf(id,...values)</dt>
 <dd>for an id that is in a loop, does the response for any iteration of the loop contain any of the values.</dd>
-<dt>gridValueIsOneOf(gridId,...values)</dt>
-<dd>for an grid, does the response for any iteration of the loop contain any of the values.</dd>
+<dt>gridQuestionsValueIsOneOf(gridId,...values)</dt>
+<dd>for an grid, does the response for any of the grid questions contain any of the values.</dd>
 
 <pre>
 [Q1] 
