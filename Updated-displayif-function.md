@@ -59,7 +59,8 @@ are the same, return 0.  Dates must be numeric.  <b>Months go from 0 (Jan) to 11
 <dd> Assuming that you have a select all that apply question, this returns the number of options selected. See the warning in <strong>isSelected(id)</strong></dd>
 
 <dt>valueOrDefault("x","id1","id2"...)</dt>
-<dd>if x exist, return the value of x. Otherwise, work through the other ids looking for a valid value.  If not of the ids have a valid value, return the last id as string value. 
+<dd>if x exist, return the value of x. Otherwise, work through the other ids looking for a valid value.  If not of the ids have a valid value, return the last id as string value. <b><i>Because valueOrDefault expects Ids, you cannot have expressions in the function, expect for the last value, which will be returned as a string.</i></b>  
+<p>For example, if x is not defined and id2=3, <code>valueOrDefault("x",_value("id2")-1)</code> returns "2"</p>
 
 <dt>loopValueIsOneOf(id,...values)</dt>
 <dd>for an id that is in a loop, does the response for any iteration of the loop contain any of the values.</dd>
@@ -86,4 +87,4 @@ Three cases where the markdown is evaluated are in the 1) displayIf and for nume
 
 [Q2] What year where you born? |__|__|min=#currentYear-_value('Q1')-1 max=#currentYear-_value('Q1')|
 ```
-
+You can pipe simple math to a question using {# } like `{# #currentYear - 10}`
