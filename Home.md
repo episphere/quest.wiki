@@ -57,7 +57,6 @@ Example:
 [SEX!] What was your biological sex assigned at birth? 
 (1) Female
 (2) Male 
-(3) Intersex or other 
 
 
 [SEX2] 
